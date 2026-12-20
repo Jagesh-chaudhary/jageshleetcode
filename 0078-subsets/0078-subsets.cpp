@@ -1,10 +1,7 @@
 class Solution {
 public:
 
-    void printSubsets(vector<int>& nums, int index,
-          vector<int>& subset,
-          vector<vector<int>>& ans) {
-
+    void printSubsets(vector<int>& nums, int index, vector<int>& subset,vector<vector<int>>& ans) {
         if(index == nums.size()) {
             ans.push_back(subset);
             return;
