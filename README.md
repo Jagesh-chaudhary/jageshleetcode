@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/Jagesh-chaudhary/jageshleetcode/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Jagesh-chaudhary/jageshleetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Jagesh-chaudhary/jageshleetcode/tree/master/0344-reverse-string) |
+| [0412-fizz-buzz](https://github.com/Jagesh-chaudhary/jageshleetcode/tree/master/0412-fizz-buzz) |
 | [0567-permutation-in-string](https://github.com/Jagesh-chaudhary/jageshleetcode/tree/master/0567-permutation-in-string) |
 | [0678-valid-parenthesis-string](https://github.com/Jagesh-chaudhary/jageshleetcode/tree/master/0678-valid-parenthesis-string) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Jagesh-chaudhary/jageshleetcode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
@@ -210,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Jagesh-chaudhary/jageshleetcode/tree/master/0054-spiral-matrix) |
+| [0412-fizz-buzz](https://github.com/Jagesh-chaudhary/jageshleetcode/tree/master/0412-fizz-buzz) |
 | [0735-asteroid-collision](https://github.com/Jagesh-chaudhary/jageshleetcode/tree/master/0735-asteroid-collision) |
 | [0867-transpose-matrix](https://github.com/Jagesh-chaudhary/jageshleetcode/tree/master/0867-transpose-matrix) |
 | [3894-traffic-signal-color](https://github.com/Jagesh-chaudhary/jageshleetcode/tree/master/3894-traffic-signal-color) |
@@ -227,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0326-power-of-three](https://github.com/Jagesh-chaudhary/jageshleetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Jagesh-chaudhary/jageshleetcode/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/Jagesh-chaudhary/jageshleetcode/tree/master/0367-valid-perfect-square) |
+| [0412-fizz-buzz](https://github.com/Jagesh-chaudhary/jageshleetcode/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/Jagesh-chaudhary/jageshleetcode/tree/master/0509-fibonacci-number) |
 | [0593-valid-square](https://github.com/Jagesh-chaudhary/jageshleetcode/tree/master/0593-valid-square) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Jagesh-chaudhary/jageshleetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
